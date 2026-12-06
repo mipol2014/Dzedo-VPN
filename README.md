@@ -1,4 +1,3 @@
-# Dzedo-VPN
 # Dzedo VPN
 
 **A Windows desktop prototype for managing a WireGuard VPN tunnel.**
