@@ -1,4 +1,4 @@
-# Dzedo VPN
+# [Dzedo VPN](https://dzedo-vpn.mipol20414.workers.dev/)
 **A Windows desktop prototype for managing a WireGuard VPN tunnel.**
 
 Dzedo VPN is an open-source C# Windows application with a modern dark Liquid Glass-inspired interface. It allows users to import a WireGuard configuration, connect, disconnect, and view basic connection information.
@@ -11,7 +11,6 @@ Dzedo VPN is an open-source C# Windows application with a modern dark Liquid Gla
 - Windows service status monitoring
 - Public IP address check
 - Windows UAC administrator permission
-- Web: https://dzedo-vpn.mipol20414.workers.dev/
 
 ## Requirements
 
