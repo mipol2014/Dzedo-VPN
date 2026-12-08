@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b13">
+<meta name="description" content="Dzedo VPN – jednoduchšie pochopenie VPN, bezpečnejšie pripojenie a správa WireGuard a OpenVPN profilov.">
+<title>Dzedo VPN — Own your connection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<meta property="og:site_name" content="Dzedo VPN">
+<meta property="og:title" content="Dzedo VPN — Own your connection">
+<meta property="og:description" content="Understand VPN technology, protect your connection and manage your VPN profiles.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+ <a class="brand" href="#home" aria-label="Dzedo VPN home">
+  <svg class="brand-mark" viewBox="0 0 52 52" role="img" aria-label="Dzedo VPN logo"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9be7e0"/><stop offset="1" stop-color="#7592ff"/></linearGradient></defs><path d="M26 3 45 10v14c0 12-7.7 20.1-19 25C14.7 44.1 7 36 7 24V10L26 3Z" fill="url(#lg)"/><path d="M16 17h8.4c6.8 0 10.6 3.4 10.6 9s-3.8 9-10.6 9H16V17Zm7.8 13.2c3.1 0 4.8-1.4 4.8-4.2s-1.7-4.2-4.8-4.2h-2.2v8.4h2.2Z" fill="#091322"/><path d="M33 17h5l-7 18h-5l7-18Z" fill="#091322"/></svg>
+  <span class="brand-word">DZEDO<span>VPN</span><small>OWN YOUR CONNECTION</small></span>
+ </a>
+ <nav id="nav"><a href="#vpn">VPN basics</a><a href="#benefits">Why VPN</a><a href="#gallery">Gallery</a><a href="#guide">How to start</a><a href="#app">Dzedo VPN</a><a href="#faq">FAQ</a><a href="#team">Team</a></nav>
+ <div class="header-actions">
+  <div class="theme-control"><button id="themeBtn" class="theme-btn" aria-label="Change colour theme" title="Change theme">◐ <span>Theme</span></button><div class="theme-menu" id="themeMenu"><button data-theme="dark">Midnight</button><button data-theme="light">Light</button><button data-theme="aurora">Aurora</button></div></div>
+  <div class="language" aria-label="Select language"><button class="lang-current" id="langCurrent"><span>SK</span>⌄</button><div class="lang-menu" id="langMenu"><button data-lang="sk">🇸🇰 Slovenčina</button><button data-lang="uk">🇺🇦 Українська</button><button data-lang="en">🇬🇧 English</button></div></div>
+  <a class="header-cta" href="https://github.com/mipol2014/Dzedo-VPN/releases" target="_blank" rel="noreferrer">Download <span>↗</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+ </div>
+</header>
+
+<main id="home">
+<section class="hero">
+ <div class="hero-copy">
+  <div class="kicker"><span class="pulse"></span> A SMARTER WAY TO CONNECT</div>
+  <h1>Privacy is not<br>an extra. It's <em>yours.</em></h1>
+  <p class="hero-text">Understand how VPN works, learn how to protect your connection, and manage your VPN profiles with Dzedo VPN for Windows.</p>
+  <div class="hero-actions"><a class="button button-main" href="https://github.com/mipol2014/Dzedo-VPN/releases">Explore Dzedo VPN <span>↗</span></a><a class="text-link" href="#vpn">Discover VPN <span>↓</span></a></div>
+  <div class="hero-proof"><span class="proof-icon">✳</span><span>WIREGUARD</span><i></i><span>OPENVPN</span><i></i><span>WINDOWS</span></div>
+ </div>
+ <div class="hero-photo">
+  <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=88" alt="Glowing digital network around planet Earth">
+  <div class="photo-shade"></div>
+  <div class="hero-photo-label"><span class="live-dot"></span><div><b>Your connection. Your control.</b><small>Explore a more private internet experience.</small></div></div>
+  <div class="hero-logo-stamp"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 3 45 10v14c0 12-7.7 20.1-19 25C14.7 44.1 7 36 7 24V10L26 3Z" fill="currentColor"/><path d="M16 17h8.4c6.8 0 10.6 3.4 10.6 9s-3.8 9-10.6 9H16V17Zm7.8 13.2c3.1 0 4.8-1.4 4.8-4.2s-1.7-4.2-4.8-4.2h-2.2v8.4h2.2Z" fill="#10192a"/></svg><span>DZEDO VPN</span></div>
+ </div>
+</section>
+<section class="metrics">
+ <div><b>01</b><span>Understand VPN</span></div><div><b>02</b><span>Choose your setup</span></div><div><b>03</b><span>Connect with confidence</span></div><div class="metric-note">CLEAR. SIMPLE. INFORMATIVE.</div>
+</section>
+<section class="section" id="vpn">
+ <div class="section-top"><div><div class="eyebrow">01 / THE ESSENTIALS</div><h2>So, what exactly<br>is a <em>VPN?</em></h2></div><p class="section-intro">VPN stands for <b>Virtual Private Network</b>. It creates an encrypted connection between your device and a VPN server, helping protect the data travelling across that connection.</p></div>
+ <div class="vpn-feature">
+  <div class="vpn-image"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1100&q=85" alt="Server racks with blue status lights"><span class="image-caption">A PRIVATE PATH THROUGH THE INTERNET</span></div>
+  <div class="vpn-copy"><div class="number-tag">01 — HOW IT WORKS</div><h3>A protected tunnel<br>for your traffic.</h3><p>When you connect, your internet traffic travels through an encrypted tunnel to the VPN server. Websites generally see the server's public IP address instead of your own.</p><div class="mini-flow"><span>YOUR DEVICE</span><b>⟶</b><span class="flow-active">ENCRYPTED VPN</span><b>⟶</b><span>INTERNET</span></div></div>
+ </div>
+ <div class="info-grid">
+  <article><span class="info-icon">⌁</span><h3>Encryption</h3><p>Helps prevent people on the same local network from easily reading your traffic between your device and the VPN server.</p></article>
+  <article><span class="info-icon">◎</span><h3>IP address</h3><p>Websites usually see the VPN server's IP address. This can make your approximate network location less visible to them.</p></article>
+  <article><span class="info-icon">↗</span><h3>VPN provider</h3><p>You are trusting the VPN provider with the traffic that passes through its servers. Choose a provider carefully.</p></article>
+ </div>
+ <div class="reality"><b>THE REALITY CHECK</b><p>A VPN does not make you completely anonymous, does not replace antivirus software, and cannot stop phishing, unsafe downloads, account tracking or cookies. HTTPS, updates and strong passwords still matter.</p></div>
+</section>
+<section class="photo-break">
+ <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=85" alt="Close-up of electronic circuit board">
+ <div class="photo-break-overlay"><div class="eyebrow">YOUR DIGITAL LIFE, BETTER UNDERSTOOD</div><h2>Security starts<br>with knowing <em>how it works.</em></h2></div>
+</section>
+<section class="section" id="benefits">
+ <div class="section-top"><div><div class="eyebrow">02 / WHO IS IT FOR?</div><h2>One tool.<br><em>Many reasons.</em></h2></div><p class="section-intro">A VPN can be useful in different situations. The right setup depends on what you want to protect and which provider you trust.</p></div>
+ <div class="audience-grid">
+  <article class="audience-card"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=82" alt="Laptop on a cafe table"><div><span>01 / EVERYDAY</span><h3>Public Wi-Fi users</h3><p>Add an encrypted connection when using networks in cafés, hotels, airports or other public places.</p></div></article>
+  <article class="audience-card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=82" alt="Mountain landscape and travel road"><div><span>02 / ON THE MOVE</span><h3>People who travel</h3><p>Use a trusted VPN when connecting through unfamiliar networks while travelling.</p></div></article>
+  <article class="audience-card"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=82" alt="People working together around a laptop"><div><span>03 / WORK & STUDY</span><h3>Remote workers</h3><p>Connect to company or school resources through an authorised organisation VPN.</p></div></article>
+  <article class="audience-card"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=82" alt="Retro gaming setup"><div><span>04 / AT HOME</span><h3>Everyday users & gamers</h3><p>Manage how your traffic is routed. Remember that a VPN can also increase ping and does not guarantee faster gaming.</p></div></article>
+ </div>
+</section>
+
+<section class="section visual-gallery" id="gallery">
+ <div class="section-top"><div><div class="eyebrow">VISUAL GUIDE / EXPLORE</div><h2>Technology in<br><em>everyday life.</em></h2></div><p class="section-intro">A closer look at the devices, networks and places where digital privacy matters.</p></div>
+ <div class="gallery-grid">
+  <figure class="gallery-large"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85" alt="Laptop used for work and communication"><figcaption><b>Connected wherever you work</b><span>DEVICES & CONNECTIONS</span></figcaption></figure>
+  <figure><img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=85" alt="Laptop on a desk in a modern workspace"><figcaption><b>Digital workspace</b><span>WORK & STUDY</span></figcaption></figure>
+  <figure><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" alt="City lights at night"><figcaption><b>Networks everywhere</b><span>ONLINE WORLD</span></figcaption></figure>
+  <figure><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=85" alt="Abstract cybersecurity digital lock"><figcaption><b>Security by design</b><span>CYBERSECURITY</span></figcaption></figure>
+ </div>
+</section>
+<section class="section security-section" id="security">
+ <div class="section-top"><div><div class="eyebrow">PRACTICAL SECURITY</div><h2>Your everyday<br><em>security checklist.</em></h2></div><p class="section-intro">A VPN is one layer. Combine it with these habits for a safer digital routine.</p></div>
+ <div class="security-grid">
+  <article><b>01</b><h3>Use HTTPS</h3><p>Check that websites use an encrypted HTTPS connection, especially when signing in or paying.</p></article>
+  <article><b>02</b><h3>Enable MFA</h3><p>Protect important accounts with multi-factor authentication wherever it is available.</p></article>
+  <article><b>03</b><h3>Update regularly</h3><p>Install operating-system, browser and application security updates promptly.</p></article>
+  <article><b>04</b><h3>Verify your VPN</h3><p>Check the connection status and understand what your VPN provider can and cannot protect.</p></article>
+ </div>
+</section>
+<section class="section guide-section" id="guide">
+ <div class="section-top"><div><div class="eyebrow">03 / GETTING STARTED</div><h2>Your first VPN.<br><em>Step by step.</em></h2></div><p class="section-intro">New to VPNs? Follow this practical checklist. The exact buttons and screens may differ between providers.</p></div>
+ <div class="guide-layout"><div class="guide-list">
+  <article><b>01</b><div><h3>Choose a trustworthy provider</h3><p>Compare privacy policies, independent audits, security features, server locations, pricing and free-plan limits. Understand what data the provider stores.</p></div></article>
+  <article><b>02</b><div><h3>Install the official app</h3><p>Download it from the provider's official website or a trusted app store. Check the publisher and requested permissions.</p></div></article>
+  <article><b>03</b><div><h3>Sign in and select a server</h3><p>Choose a nearby server for lower latency, unless you have another specific reason to choose a location.</p></div></article>
+  <article><b>04</b><div><h3>Connect and verify</h3><p>Press Connect, check the app status and verify that your public IP address has changed as expected.</p></div></article>
+  <article><b>05</b><div><h3>Keep your setup safe</h3><p>Update your VPN app, use multi-factor authentication and keep your operating system and browser up to date.</p></div></article>
+ </div><div class="guide-side"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85" alt="Laptop and digital workspace"><div class="guide-side-caption"><span>THE SIMPLE CHECKLIST</span><b>Take control of<br>your connection.</b><small>Five steps. A clearer start.</small></div></div></div>
+</section>
+<section class="section app-section" id="app">
+ <div class="section-top"><div><div class="eyebrow">04 / MEET THE PROJECT</div><h2>Introducing<br><em>Dzedo VPN.</em></h2></div><p class="section-intro">A Windows desktop client designed to make VPN profile management clearer, with support for WireGuard and OpenVPN configurations.</p></div>
+ <div class="app-hero">
+  <div class="app-copy"><div class="app-brand"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 3 45 10v14c0 12-7.7 20.1-19 25C14.7 44.1 7 36 7 24V10L26 3Z" fill="currentColor"/><path d="M16 17h8.4c6.8 0 10.6 3.4 10.6 9s-3.8 9-10.6 9H16V17Zm7.8 13.2c3.1 0 4.8-1.4 4.8-4.2s-1.7-4.2-4.8-4.2h-2.2v8.4h2.2Z" fill="#10192a"/></svg><span>DZEDO VPN</span></div><h3>Your VPN profiles.<br>One clear place.</h3><p>Dzedo VPN is a client interface — not a VPN server or internet provider. You still need a VPN service and valid configuration files from your provider.</p><a class="button button-main" href="https://github.com/mipol2014/Dzedo-VPN/releases" target="_blank" rel="noreferrer">View releases ↗</a></div>
+  <div class="app-visual"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1100&q=85" alt="Modern workspace with computers"><div class="app-overlay-card"><span>SUPPORTED PROTOCOLS</span><b>WireGuard <i>+</i> OpenVPN</b><small>Windows desktop client</small></div></div>
+ </div>
+ <div class="protocol-grid"><article><div class="protocol-symbol">W</div><div><h3>WireGuard</h3><p>A modern, lightweight VPN protocol. Configuration files commonly use the <code>.conf</code> extension.</p></div></article><article><div class="protocol-symbol openvpn">O</div><div><h3>OpenVPN</h3><p>A widely used and flexible VPN protocol. Configuration files commonly use the <code>.ovpn</code> extension.</p></div></article></div>
+ <div class="setup-note"><b>Important: Windows permissions</b><p>Some VPN tunnel drivers and network changes require Windows administrator approval. Dzedo VPN cannot safely bypass Windows security permissions. Whether a profile can connect without admin rights depends on the installed driver and system configuration.</p></div>
+ <div class="github-strip"><div><span>OPEN-SOURCE PROJECT</span><h3>Explore the project on GitHub.</h3><p>Browse the source code, check releases or report an issue.</p></div><a class="button button-light" href="https://github.com/mipol2014/Dzedo-VPN" target="_blank" rel="noreferrer">Open GitHub ↗</a></div>
+</section>
+<section class="section faq-section" id="faq"><div class="eyebrow">05 / GOOD TO KNOW</div><h2>Questions, <em>answered.</em></h2><div class="faq-list">
+ <details><summary>Does a VPN make me completely anonymous?</summary><p>No. Websites can still identify you through accounts, cookies and browser fingerprinting. Your VPN provider may also process connection metadata.</p></details>
+ <details><summary>Is every VPN free?</summary><p>No. Some providers offer limited free plans, while others require a subscription. Be cautious with unknown free VPN services.</p></details>
+ <details><summary>Will a VPN make my internet or games faster?</summary><p>Usually not. A VPN can add latency because your traffic travels through another server. Results depend on routing and your connection.</p></details>
+ <details><summary>Is Dzedo VPN itself a VPN provider?</summary><p>No. Dzedo VPN is a Windows client interface for managing VPN profiles. You need a separate VPN provider, server and valid configuration.</p></details>
+ <details><summary>Do I need administrator rights?</summary><p>Some interface features may work as a standard user, but VPN tunnel drivers and network configuration may require administrator approval.</p></details>
+ <details><summary>Does a VPN protect me from viruses?</summary><p>No. Keep your device updated, use reputable security software and be careful with suspicious links and downloads.</p></details>
+</div></section>
+
+<section class="section team-section" id="team">
+ <div class="section-top">
+  <div><div class="eyebrow">06 / THE PEOPLE BEHIND THE PROJECT</div><h2>Built by people.<br><em>Made to connect.</em></h2></div>
+  <p class="section-intro">Meet the contributors behind Dzedo VPN. Follow their work and explore their GitHub projects.</p>
+ </div>
+ <div class="team-grid">
+  <article class="team-card">
+   <img class="team-avatar" src="https://github.com/mipol2014.png" alt="GitHub profilová fotografia Michala Polyaka" loading="lazy" width="54" height="54">
+   <div class="team-role">FOUNDER & DEVELOPER</div>
+   <h3>Michal Polyak</h3>
+   <p>Project creator and developer of Dzedo VPN.</p>
+   <a href="https://github.com/mipol2014" target="_blank" rel="noreferrer"> <span>GitHub</span> @mipol2014 <b>↗</b></a>
+  </article>
+  <article class="team-card">
+   <img class="team-avatar team-avatar-alt" src="https://github.com/andriykrytskyi.png" alt="GitHub profilová fotografia Andriiho" loading="lazy" width="54" height="54">
+   <div class="team-role">CONTRIBUTOR</div>
+   <h3>Andrii</h3>
+   <p>Contributor to the Dzedo VPN project.</p>
+   <a href="https://github.com/andriykrytskyi" target="_blank" rel="noreferrer"><span>GitHub</span> @andriykrytskyi <b>↗</b></a>
+  </article>
+ </div>
+</section>
+
+<section class="closing"><div class="closing-mark"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 3 45 10v14c0 12-7.7 20.1-19 25C14.7 44.1 7 36 7 24V10L26 3Z" fill="currentColor"/><path d="M16 17h8.4c6.8 0 10.6 3.4 10.6 9s-3.8 9-10.6 9H16V17Zm7.8 13.2c3.1 0 4.8-1.4 4.8-4.2s-1.7-4.2-4.8-4.2h-2.2v8.4h2.2Z" fill="#10192a"/></svg></div><div class="eyebrow">DZEDO VPN</div><h2>Make your connection<br><em>your own.</em></h2><p>Understand the technology. Choose your provider. Stay in control.</p><a class="button button-main" href="https://github.com/mipol2014/Dzedo-VPN/releases">Get Dzedo VPN ↗</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><svg class="brand-mark" viewBox="0 0 52 52" aria-hidden="true"><path d="M26 3 45 10v14c0 12-7.7 20.1-19 25C14.7 44.1 7 36 7 24V10L26 3Z" fill="#8da7ff"/><path d="M16 17h8.4c6.8 0 10.6 3.4 10.6 9s-3.8 9-10.6 9H16V17Zm7.8 13.2c3.1 0 4.8-1.4 4.8-4.2s-1.7-4.2-4.8-4.2h-2.2v8.4h2.2Z" fill="#10192a"/></svg><span class="brand-word">DZEDO<span>VPN</span><small>OWN YOUR CONNECTION</small></span></a><p>Dzedo VPN is an independent project and is not affiliated with WireGuard, OpenVPN or any VPN provider. A VPN does not guarantee complete anonymity.</p><div class="footer-links"><a href="https://github.com/mipol2014/Dzedo-VPN">GitHub</a><a href="https://github.com/mipol2014/Dzedo-VPN/issues">Report an issue</a></div><small>© 2026 Dzedo VPN</small></footer>
+<script src="script.js"></script>
+
+</body></html>
